@@ -21,6 +21,7 @@
      - Cloud platform:
         - AWS Cloud
         - Azure Cloud
+        - Google Cloud [Firebase]
         - Cloudstack
         
      - Operating Systems:
@@ -73,7 +74,12 @@
         - Jenkins
         - Code Pipeline
         - Azure DevOps
-        - Github Actions 
+        - Github Actions
+
+    - AI
+        - Claude
+        - Cursor
+        - Antigravity 
  
 ```
 <img alt="Awesome GitHub Profile Readme" src="DEVOPS.gif"> </img>
